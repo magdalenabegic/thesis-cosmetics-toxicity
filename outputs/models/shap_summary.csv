@@ -1,0 +1,23 @@
+Feature,LR_Coefficient,Mean_abs_SHAP,Direction
+IsTradeSecret,-7.071264059310531,1.0918432695286566,non-toxic
+DaysSinceReported,0.48350272870617383,0.9119612303387096,toxic
+ChemicalCount,0.7474432020931372,0.6064116858994545,toxic
+PrimaryCategory_Nail Products,0.8357219666190621,0.2364263823122323,toxic
+SubCategory_Nail Polish and Enamel,-0.6056107326051328,0.14576264426747965,non-toxic
+IsDiscontinued,-0.7412790734059623,0.11175772289899052,non-toxic
+"SubCategory_Lip Color - Lipsticks, Liners, and Pencils",-0.47090572524371,0.10842642838381344,non-toxic
+ReportingSpanDays,0.10801129037767644,0.06563474147112529,toxic
+SubCategory_Hair Dyes and Colors,-2.076759179143203,0.06230277537429608,non-toxic
+PrimaryCategory_Hair Coloring Products,1.381124376368611,0.04851255851999232,toxic
+Month,-0.009992829553725284,0.038318850741044096,non-toxic
+PrimaryCategory_Fragrances,1.983263867862201,0.012976644718836649,toxic
+PrimaryCategory_Personal Care Products,1.3654898087440601,0.00744541880449324,toxic
+SubCategory_Skin Bleaching (making a cosmetic claim) ,-0.3941390940865368,0.004362608293324262,non-toxic
+SubCategory_Perfumes/Eaux de Parfum,1.2367271551044643,0.00134866647230585,toxic
+Year,-7.961394391366632e-05,0.0005692396989827215,non-toxic
+PrimaryCategory_Shaving Products,0.7205401028600905,0.0,toxic
+PrimaryCategory_Tattoos and Permanent Makeup,1.9840249836485313,0.0,toxic
+SubCategory_Aftershave Products,-0.11116575040083564,0.0,non-toxic
+SubCategory_Cologne,1.1033764705642513,0.0,toxic
+SubCategory_Baby Shampoos,0.0093512386004204,0.0,toxic
+SubCategory_Hair Straighteners,0.10484444292838391,0.0,toxic
