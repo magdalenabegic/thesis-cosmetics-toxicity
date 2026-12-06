@@ -1,0 +1,104 @@
+Feature,Importance share — Random Forest (none),Importance share — XGBoost (class_weight),Direction — Random Forest (none),Direction — XGBoost (class_weight)
+ChemicalCount,0.39738975334243104,0.29608812645352434,raises risk,raises risk
+Cat: Makeup Products (non-permanent),0.11777024881688208,0.13129808035612192,lowers risk,lowers risk
+Sub: Foundations and Bases,0.04794185029497806,0.13210676551837758,lowers risk,lowers risk
+Cat: Nail Products,0.039365345282829804,0.003987042219324832,raises risk,raises risk
+Sub: Mascara/Eyelash Products,0.030100242240354156,0.02678899404973871,raises risk,raises risk
+Cat: Hair Care Products (non-coloring),0.028263476470607823,0.010634807132519413,raises risk,raises risk
+Sub: Eyeliner/Eyebrow Pencils,0.02619171793642249,0.03310437019313117,raises risk,raises risk
+"Sub: Lip Color - Lipsticks, Liners, and Pencils",0.020819888553123687,0.04734917475521985,raises risk,lowers risk
+IsDiscontinued,0.01986232958434744,0.04474877583673763,lowers risk,lowers risk
+Sub: Eye Shadow,0.017461941707907942,0.012014494835977815,lowers risk,lowers risk
+Cat: Fragrances,0.014823672850612408,0.006895547074411111,raises risk,raises risk
+Cat: Skin Care Products,0.011947481557166052,0.007240029860109295,raises risk,lowers risk
+Sub: Nail Polish and Enamel,0.01189325032525313,0.02336466881989343,lowers risk,lowers risk
+Sub: UV Gel Nail Polish,0.011686154269097066,0.012575896911726064,raises risk,lowers risk
+Sub: Sunscreen (making a cosmetic claim),0.011070887104093794,0.01275653916762382,lowers risk,lowers risk
+Cat: Sun-Related Products,0.011021998404514356,0.01673713352401737,lowers risk,lowers risk
+Sub: Blushes,0.010998873472363726,0.017676785005462894,lowers risk,lowers risk
+Sub: Products Related to Hair Coloring,0.010135689080668987,0.005325740620669764,raises risk,raises risk
+Sub: Face Powders,0.009444715422392799,0.01568709127467695,lowers risk,lowers risk
+Sub: Artificial Nails and Related Products,0.009079645220594953,0.0040717440850923416,raises risk,lowers risk
+Sub: Lip Gloss/Shine,0.008891566481433482,0.024938713078790295,lowers risk,lowers risk
+Cat: Tattoos and Permanent Makeup,0.008556056123426813,0.001050088966379396,raises risk,raises risk
+Cat: Personal Care Products,0.008233278418275371,0.0014245414162475374,raises risk,raises risk
+Sub: Tattoos and Permanent Makeup,0.007536910015874839,9.700619379698649e-05,raises risk,raises risk
+Sub: Hair Conditioners (rinse-out),0.006032726900480256,0.0012258197802083367,raises risk,lowers risk
+Sub: Other Personal Care Product,0.005871054538391638,0.002280820416544543,raises risk,raises risk
+Cat: Shaving Products,0.00577484510336352,0.002951679830960051,raises risk,raises risk
+Sub: Makeup Fixatives,0.0057673108214321275,0.005833626846993915,raises risk,raises risk
+Sub: Perfumes/Eaux de Parfum,0.005551240873866156,0.0008221397264540436,raises risk,raises risk
+Sub: Nail Decoration,0.005087197833065873,0.00034818177817545916,raises risk,raises risk
+Cat: Bath Products,0.004721410852827701,0.007515061500443145,lowers risk,lowers risk
+Sub: Aftershave Products,0.004035125097353549,0.000582467016512538,raises risk,raises risk
+Sub: Other Makeup Product,0.0039817748139392845,0.002313104397247994,lowers risk,lowers risk
+Sub: Basecoats and Undercoats,0.003739547157265917,0.001806918215366742,raises risk,raises risk
+Sub: Perfumes - Oils and Lotions,0.0036025438807027357,0.00034270739578692926,raises risk,raises risk
+Sub: Hair Shampoos (making a cosmetic claim),0.0032830469196465746,0.0042115583835771065,lowers risk,lowers risk
+Sub: Hair Styling Products,0.0031479628224711357,0.0010684781602500798,raises risk,lowers risk
+Sub: Hand Cleansers and Sanitizers,0.0029853092107106904,0.0034851036417828823,lowers risk,lowers risk
+Sub: Body Washes and Soaps,0.0027323246554580927,0.0026674196383795995,raises risk,lowers risk
+Sub: Skin Moisturizers (making a cosmetic claim),0.0025553296792787663,0.006998606229730001,raises risk,lowers risk
+Sub: Skin Fresheners,0.002553959036089694,0.0004263776126009533,raises risk,raises risk
+Sub: Facial Cream,0.002425541259992028,0.0030606048232709273,raises risk,raises risk
+Sub: Underarm Deodorants,0.0020807230338084856,0.0007789952875716057,raises risk,raises risk
+Sub: Facial Masks,0.0020721126467218103,0.004935218990664307,lowers risk,lowers risk
+Sub: Perfumes - Solids and Powders,0.001995311547446675,0.001177126952310984,lowers risk,lowers risk
+Sub: Lip Balm (making a cosmetic claim),0.0019835793478916643,0.00398703082492508,lowers risk,lowers risk
+Sub: Other Fragrances,0.0019615516454313813,0.0010422171453111867,lowers risk,lowers risk
+Sub: Cologne,0.001939043125550859,0.00039847241426394203,—,—
+Sub: Shaving Cream and other Beard Softeners,0.0015120937403592962,7.34675644541815e-05,raises risk,raises risk
+Sub: Bubble and Foam Bath Products,0.0014976589107953513,0.0034197843336563776,lowers risk,lowers risk
+Sub: Nighttime Skin Care,0.001384270910593528,0.0012773499275877693,raises risk,raises risk
+Sub: Skin Toner (making a cosmetic claim),0.0013437908561372348,0.0009871747881524029,raises risk,raises risk
+Cat: Hair Coloring Products,0.0012061630348945381,0.0060271475092666185,raises risk,lowers risk
+Sub: Other Nail Products,0.001198393028410208,0.0009845649008893597,raises risk,raises risk
+Cat: Oral Hygiene Products,0.0010557495389582764,0.008518918145607492,lowers risk,lowers risk
+Sub: Anti-Wrinkle/Anti-Aging Products (making a cosmetic claim),0.0009981702598212655,0.002249537092027254,raises risk,lowers risk
+Sub: Bath Additives,0.0009802710159833325,0.0041546137313798375,lowers risk,lowers risk
+Sub: Skin Cleansers,0.0008180170883592152,0.004012477254225751,raises risk,lowers risk
+Sub: Rouges,0.0007252102870016545,0.0007317936447697102,raises risk,raises risk
+Cat: Baby Products,0.0007101604084589041,0.0010464237298113844,raises risk,raises risk
+Sub: Nail Polish and Enamel Removers,0.0006777686442895876,0.0003477595871786728,raises risk,raises risk
+Sub: Makeup Preparations,0.0006571405679544522,0.0007924147000467473,lowers risk,lowers risk
+Sub: Hair Dyes and Colors,0.0006570332104574383,0.002054871064691546,lowers risk,raises risk
+Sub: Other Hair Care Product,0.0006392148144028022,0.00023452553198483487,lowers risk,lowers risk
+Sub: Toilet Water/Eaux de Toilette,0.0005515495629182901,0.0005182273847344709,raises risk,lowers risk
+Sub: Teeth Cleaning Products,0.000516297274570161,0.0009271611113541106,lowers risk,lowers risk
+Sub: Permanent Waves and Wave Sets,0.0004948010821830142,0.0003821727254196581,—,—
+Sub: Baby Shampoos,0.0003807197895814078,0.00014738591984852513,raises risk,raises risk
+Sub: Hair Shampoos with Anti-Dandruff properties,0.00037482999033161177,0.0001484742132117748,raises risk,raises risk
+Sub: Scrubs and Exfoliants,0.0003498417591282131,0.0009516670468993056,raises risk,lowers risk
+"Sub: Paints (e.g. facial, body)",0.00034391630019674934,0.00033070462054687167,raises risk,raises risk
+Sub: Sprays (excluding fragrances),0.0003010118829658469,0.0008822687145778193,raises risk,lowers risk
+Sub: Cuticle Softeners,0.0002901890979192161,0.00018390602503352908,—,—
+Sub: Hair Conditioners (leave-in),0.00026775192200622543,0.00012162133042079835,—,—
+Sub: Suntan Enhancers,0.0002576647172526464,0.0005038713525997696,lowers risk,lowers risk
+Sub: Antiperspirants (making a cosmetic claim),0.0002565776754395317,1.9020110686789843e-05,—,—
+Sub: Hair Straighteners,0.00025111177661142213,5.615374554602941e-05,—,—
+Sub: Hair Tints and Rinses (coloring),0.00024531613210930053,0.0011556609286754475,—,—
+Sub: Other Shaving Product,0.00022612772873295954,6.38658954662234e-05,—,—
+Sub: Baby Wash/Soap,0.00020408975841615956,6.25718263649645e-05,raises risk,raises risk
+Sub: Depilatories,0.00019638345344981161,0.0006048352487203852,lowers risk,lowers risk
+Sub: Other Skin Care Product,0.00019007870660026917,0.0009289720233065902,lowers risk,lowers risk
+Sub: Skin Bleaching (making a cosmetic claim),0.00018886919708773563,0.0004475758678423334,—,—
+Sub: Douches,0.00017592155273794767,0.00021529103032559877,—,—
+Sub: Acne Products (making a cosmetic claim),0.0001691236787417271,0.0012283333847934812,lowers risk,lowers risk
+Sub: Foot Powders and Sprays,0.00016848335996182872,0.0002755483763625733,raises risk,raises risk
+Sub: Indoor Tanning Products,0.00014043432212779784,0.0004096273891905016,raises risk,lowers risk
+Sub: Other Hair Coloring Product,0.00012395430033272845,0.0008396177671486117,lowers risk,lowers risk
+Sub: Nail Creams and Lotions,0.00011440851880999202,0.00019628471576438287,—,—
+"Sub: Powders (excluding aftershave, baby powder, and makeup face powder)",0.00010471489759014553,0.0005272385318338162,raises risk,lowers risk
+Sub: Other Bath Products,0.0001021406131406517,0.0014037563219411408,lowers risk,lowers risk
+Sub: Hair Color Sprays (aerosol),9.788771379056014e-05,0.0005432279511728713,lowers risk,lowers risk
+Sub: Other Sun-Related Product,8.323091272747372e-05,9.829793416779622e-05,—,—
+Sub: Baby Skin Care,8.224927562753123e-05,0.00012890829119277145,raises risk,lowers risk
+Sub: Diaper Rash Treatment,8.099584240021116e-05,4.9341397131198614e-05,—,—
+Sub: Hair Lighteners with Color,7.353338780713813e-05,0.000316177045723914,lowers risk,lowers risk
+Sub: Hair Bleaches,5.1322602706984094e-05,0.00011129466426266223,—,—
+Sub: Teeth Whitening Products,3.8558934648269254e-05,3.9245179147283306e-05,lowers risk,raises risk
+"Sub: Lubricants  (e.g. personal, sexual, massage oil)",3.3201509772489855e-05,0.0,—,—
+Sub: Other Baby Products,2.8493462793275758e-05,0.0,—,—
+Sub: Skin Astringent (making a cosmetic claim),1.3607504169501475e-05,4.734843115669208e-05,—,—
+Sub: Mouthwashes and Breath Fresheners,1.7506368374779247e-06,0.0,—,—
+Sub: Other Oral Hygiene Product,2.0707005974063027e-07,0.0,lowers risk,—

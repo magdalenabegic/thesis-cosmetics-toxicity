@@ -1,0 +1,24 @@
+{
+  "Logistic Regression": {
+    "C": 10,
+    "max_iter": 2000
+  },
+  "Decision Tree": {
+    "criterion": "entropy",
+    "max_depth": null,
+    "min_samples_leaf": 20
+  },
+  "Random Forest": {
+    "n_estimators": 200,
+    "max_depth": 20,
+    "min_samples_leaf": 1,
+    "max_features": "sqrt"
+  },
+  "XGBoost": {
+    "n_estimators": 200,
+    "max_depth": 10,
+    "learning_rate": 0.17551407525711657,
+    "subsample": 0.9755002932030039,
+    "colsample_bytree": 0.8496245198402915
+  }
+}
